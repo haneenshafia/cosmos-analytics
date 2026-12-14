@@ -195,4 +195,4 @@ elif page=="Geographic Map":
         st.map(g.rename(columns={"_lat":"latitude","_lon":"longitude"})[["latitude","longitude"]],latitude="latitude",longitude="longitude")
         st.dataframe(g.drop(columns=["_lat","_lon"]).head(20),use_container_width=True,hide_index=True)
 
-st.markdown("<hr><div style='text-align:center;color:#7385AD;font-size:.76rem;letter-spacing:.1em'>COSMOS ANALYTICS · EXPLORE ANY DATASET</div>",unsafe_allow_html=True)
+st.markdown("<hr><div style='text-align:center;color:#7385AD;font-size:.76rem;letter-spacing:.1em'>Developer By: Haneen Shafia & Samah Najib</div>",unsafe_allow_html=True)
